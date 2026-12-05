@@ -1,4 +1,6 @@
-import os
+flask
+gunicorn
+
 import threading
 from flask import Flask
 import telebot

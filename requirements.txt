@@ -1,4 +1,4 @@
-import os
+python-telegram-bot
 import threading
 from flask import Flask
 import telebot

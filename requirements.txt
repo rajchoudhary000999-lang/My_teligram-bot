@@ -1,5 +1,5 @@
 python-telegram-bot
-import threading
+
 from flask import Flask
 import telebot
 from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton

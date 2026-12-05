@@ -5,8 +5,8 @@ import telebot
 from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 
 # Render Environment Variables से Token और Admin ID लेगा
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "यहाँ_अपना_BOT_TOKEN_डालें")
-ADMIN_ID = int(os.environ.get("ADMIN_ID", "0"))  # अपनी Telegram User ID डालें
+BOT_TOKEN = os.environ.get("BOT_TOKEN"9219905430:AAH4p5xlRSNI0OZjo_C4AhnRw9vn5AbVjP0,)
+ADMIN_ID = int(os.environ.get("@Delhiludoowner, "0"))  # अपनी Telegram User ID डालें
 
 bot = telebot.TeleBot(BOT_TOKEN)
 app = Flask(__name__)
